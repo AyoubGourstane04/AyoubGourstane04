@@ -1,12 +1,15 @@
+
 <div align="center">
 
-# Hi, I'm Ayoub Gourstane 👋
+# Hi, I'm Ayoub Gourstane
 
-### Software Engineering Student · Full-Stack Developer · Distributed Systems & AI Enthusiast
+**Software Engineering Student | Backend & Full-Stack Development | Applied AI**
 
-*Building practical software, from scalable backend services to AI-powered applications.*
+Building reliable software through thoughtful architecture, clean code and modern engineering practices.
 
 [Portfolio](https://personal-portfolio-ten-green.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ayoub-gourstane-545308363) · [Email](mailto:ayoubgourstan@gmail.com)
+
+**Seeking a 4-month PFE internship starting February 2027.**
 
 </div>
 
@@ -14,87 +17,105 @@
 
 ## About Me
 
-I'm a **final-year Software Engineering student at ENSAH (National School of Applied Sciences, Al Hoceima, Morocco)** with an interest in designing and building reliable, useful applications.
+I'm a final-year Computer Science Engineering student at the National School of Applied Sciences of Al Hoceima (ENSAH), Morocco.
 
-My work spans **Java/Spring Boot backends, React interfaces, microservices, databases, cloud tooling, and applied AI**. I especially enjoy connecting the pieces of a system—from architecture and APIs to deployment and the user experience.
+My work focuses on backend engineering, full-stack development, distributed systems and applied artificial intelligence. I enjoy designing and building applications across the entire software lifecycle, from architecture and implementation to testing and cloud deployment.
 
-- 🎓 Pursuing an **Engineering Degree in Computer Science (Software Engineering)** at ENSAH.
-- 🧩 Interested in **full-stack engineering, distributed architectures, automation, and AI**.
-- 💼 Previously interned at **DXC Technology Morocco** and **OBENS TRACE SOLUTIONS**.
-- 🔎 Seeking a **4-month final-year (PFE) software engineering internship starting February 2027**.
-- 🌍 Based in **Morocco**.
-
-## Tech Stack
-
-- **Languages:** Java, Python, C/C++, JavaScript, TypeScript, SQL, PHP
-- **Backend & Frontend:** Spring Boot, Spring Cloud, React, Node.js, Flask, Tailwind CSS
-- **Databases & Caching:** PostgreSQL, MySQL, MongoDB, Oracle, Redis
-- **Cloud, DevOps & Tools:** Docker, AWS, Linux, Git, Ansible, Prometheus, Grafana, ServiceNow
-- **AI & Other Technologies:** TensorFlow, Keras, Pandas, NumPy, OpenCV, JMonkeyEngine, Android SDK
+Previously interned at **DXC Technology Morocco** and **OBENS TRACE SOLUTIONS**.
 
 ## Featured Projects
 
-### 🎓 [Student Enrollment System](https://github.com/AyoubGourstane04/student-enrollment-system)
-**Java · Spring Boot · Spring Cloud · API Gateway · Docker · MySQL**
+### Form & Field — Full-Stack E-Commerce Platform
 
-A distributed student registration platform built around **microservices**. Features service discovery and API routing, centralized configuration, and containerized components.
+[Backend](https://github.com/AyoubGourstane04/shop-app-backend) · [Frontend](https://github.com/AyoubGourstane04/shop-app-frontend) · [Live Application](https://formandfield.dpdns.org)
 
-### 🔗 [Full-Stack URL Shortener](https://github.com/AyoubGourstane04/url-shortener)
-**Spring Boot · React · PostgreSQL · Redis · Docker**
+`Java 21` · `Spring Boot` · `React` · `PostgreSQL` · `Redis` · `Docker` · `OCI`
 
-A URL shortening application with REST APIs, QR-code generation, a responsive frontend, and **Redis caching** for faster link redirection.
+A full-stack e-commerce platform built around a modular monolith architecture and deployed on Oracle Cloud Infrastructure.
 
-### 🎧 [Audio Noise Reduction with Deep Learning](https://github.com/AyoubGourstane04/Noise-Reduction-Project)
-**Python · TensorFlow/Keras · U-Net · Librosa**
+- Domain-oriented architecture covering catalog, inventory, orders and payments.
+- JWT authentication, role-based authorization and idempotent payment processing.
+- Transactional outbox, concurrency control and resilience patterns.
+- Containerized cloud deployment with Nginx, Cloudflare and R2 object storage.
 
-An audio denoising and vocal-isolation project using a **U-Net neural network**, with STFT-based audio preprocessing and TPU-accelerated model training.
+### [librtsync — Real-Time Synchronization Library](https://github.com/Elafifiyoussef/rtsync)
 
-### 🗃️ [MongoDB Distributed Cluster](https://github.com/AyoubGourstane04/mongodb-distributed-cluster)
-**MongoDB · Distributed Databases**
+`C11` · `POSIX Threads` · `Linux` · `CMake` · `Valgrind`
 
-A hands-on exploration of distributed database infrastructure and MongoDB cluster configuration.
+A collaborative systems programming project implementing synchronization primitives for embedded and real-time environments.
 
-### 🧭 3D Virtual Tour & AI Assistant
-**Java · JMonkeyEngine · Gemini API · PostgreSQL · Docker · JavaFX**
+- Mutexes, semaphores, reader-writer locks, barriers, concurrent queues and thread pools.
+- Priority inheritance, monotonic timing and controlled memory allocation.
+- Seven automated test suites covering over 4,500 checks.
+- Performance benchmarks, memory analysis and concurrency validation.
 
-An interactive 3D museum organized into rendering, application logic, and data layers, featuring an **AI-powered text-to-speech guide** and a containerized PostgreSQL database.
+### [Student Enrollment System](https://github.com/AyoubGourstane04/student-enrollment-system)
 
-### ⚙️ [Simple XML Parser in C](https://github.com/AyoubGourstane04/Simple-XML-Parser-in-C)
-**C · Parsing**
+`Java` · `Spring Boot` · `Spring Cloud` · `MySQL` · `Docker`
 
-A lower-level programming project focused on implementing XML parsing logic in C.
+A distributed student enrollment platform built using a microservices architecture, featuring centralized configuration, service discovery, API gateway routing and independently containerized services.
 
-> Explore more projects in my [GitHub repositories](https://github.com/AyoubGourstane04?tab=repositories).
+### [Full-Stack URL Shortener](https://github.com/AyoubGourstane04/url-shortener)
+
+`Spring Boot` · `React` · `TypeScript` · `PostgreSQL` · `Redis` · `Docker`
+
+A full-stack application for creating and managing shortened URLs, featuring REST APIs, QR-code generation, a responsive interface and Redis-based caching for efficient redirection.
+
+### [Audio Noise Reduction with Deep Learning](https://github.com/AyoubGourstane04/Noise-Reduction-Project)
+
+`Python` · `TensorFlow` · `Keras` · `U-Net` · `Librosa`
+
+A deep learning project focused on audio denoising and vocal isolation using a U-Net neural network, STFT-based signal preprocessing and TPU-accelerated model training.
+
+### [3D Virtual Museum & AI Assistant](https://github.com/mohamedbenzraidi/robot-3d-java)
+
+`Java` · `JMonkeyEngine` · `Gemini API` · `JavaFX` · `PostgreSQL` · `Docker`
+
+A collaborative interactive 3D museum application combining real-time rendering, layered software architecture and an AI-powered virtual guide with text-to-speech capabilities.
+
+[Explore all repositories →](https://github.com/AyoubGourstane04?tab=repositories)
+
+## Technical Skills
+
+| Domain | Technologies |
+| --- | --- |
+| Programming Languages | Java, Python, C/C++, JavaScript, TypeScript, SQL, PHP |
+| Backend Engineering | Spring Boot, Spring Cloud, Spring Security, Spring Data JPA, Flask, Node.js, REST APIs |
+| Frontend Development | React, Vite, Tailwind CSS, Bootstrap |
+| Databases & Caching | PostgreSQL, MySQL, MongoDB, Redis, Oracle Database |
+| Cloud & Infrastructure | Oracle Cloud Infrastructure, AWS, Cloudflare, Nginx, Linux |
+| DevOps & Automation | Docker, Kubernetes, Jenkins, GitHub Actions, Ansible, ServiceNow |
+| AI & Machine Learning | TensorFlow, Keras, Pandas, NumPy, OpenCV, Gemini API |
+| Testing & Code Quality | JUnit, SonarQube, Valgrind, Git, Maven, CMake |
+| Observability | Prometheus, Grafana |
 
 ## Professional Experience
 
-**ServiceNow Intern · DXC Technology Morocco**  
-*Jul–Aug 2026 · Remote*
+### DXC Technology Morocco — ServiceNow Intern
 
-- Automated IT service management requests using **ServiceNow**.
-- Created a service catalog and workflows with **Flow Designer**.
-- Worked with Client Scripts, Business Rules, UI Policies, and SLAs.
+*July – August 2026 · Remote*
 
-**Full-Stack Developer Intern · OBENS TRACE SOLUTIONS**  
-*Jul–Aug 2025 · Agadir, Morocco*
+- Automated IT service management processes using ServiceNow.
+- Designed service catalogs and automated workflows with Flow Designer.
+- Implemented business rules, client scripts, UI policies and service-level agreements.
 
-- Developed a movie management web application using **Spring Boot, MongoDB, and Docker**.
-- Implemented **JWT authentication** and a responsive Bootstrap/JavaScript interface.
+### OBENS TRACE SOLUTIONS — Full-Stack Developer Intern
 
-## What I'm Interested In
+*July – August 2025 · Agadir, Morocco*
 
-`Backend Engineering` · `System Design` · `Microservices` · `Full-Stack Applications` · `Distributed Systems` · `AI/ML` · `Automation`
+- Developed a movie management web application using Spring Boot, MongoDB and Docker.
+- Implemented JWT-based authentication and a responsive web interface.
 
-## Let's Connect
+## Engineering Interests
 
-I'm interested in collaborating on meaningful software projects and joining a team for my **PFE internship starting February 2027**.
+`Software Architecture` · `Backend Engineering` · `Distributed Systems` · `Cloud Computing` · `Concurrency` · `Applied AI`
 
-- 🌐 **Portfolio:** [personal-portfolio-ten-green.vercel.app](https://personal-portfolio-ten-green.vercel.app/)
-- 💼 **LinkedIn:** [Ayoub Gourstane](https://www.linkedin.com/in/ayoub-gourstane-545308363)
-- 📧 **Email:** [ayoubgourstan@gmail.com](mailto:ayoubgourstan@gmail.com)
+---
 
 <div align="center">
 
-*Thanks for stopping by! Feel free to explore my repositories.*
+**Open to internship opportunities and technical collaborations.**
+
+[Portfolio](https://personal-portfolio-ten-green.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ayoub-gourstane-545308363) · [Email](mailto:ayoubgourstan@gmail.com)
 
 </div>
